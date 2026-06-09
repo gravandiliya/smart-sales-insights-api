@@ -1,0 +1,99 @@
+2026-06-03 01:15:33,142 - INFO - CSV files loaded successfully
+2026-06-03 01:15:33,180 - INFO - Data cleaning completed
+2026-06-03 01:15:33,242 - INFO - Data saved to SQLite database
+2026-06-03 01:15:43,751 - INFO - Chart generated successfully
+2026-06-03 01:21:59,437 - INFO - CSV files loaded successfully
+2026-06-03 01:21:59,482 - INFO - Data cleaning completed
+2026-06-03 01:21:59,570 - INFO - Data saved to SQLite database
+2026-06-03 01:22:05,872 - INFO - Chart generated successfully
+2026-06-03 01:22:51,277 - INFO - CSV files loaded successfully
+2026-06-03 01:22:51,331 - INFO - Data cleaning completed
+2026-06-03 01:22:51,419 - INFO - Data saved to SQLite database
+2026-06-03 01:24:06,155 - INFO - Chart generated successfully
+2026-06-03 01:31:33,210 - INFO - CSV files loaded successfully
+2026-06-03 01:31:33,251 - INFO - Data cleaning completed
+2026-06-03 01:31:33,331 - INFO - Data saved to SQLite database
+2026-06-03 01:31:46,688 - INFO - Chart generated successfully
+2026-06-04 04:12:48,397 - INFO - CSV files loaded successfully
+2026-06-04 04:12:48,453 - INFO - Data cleaning completed
+2026-06-04 04:12:48,542 - INFO - Data saved to SQLite database
+2026-06-04 04:12:57,735 - INFO - Chart generated successfully
+2026-06-04 04:13:06,722 - INFO - CSV files loaded successfully
+2026-06-04 04:13:06,743 - INFO - Data cleaning completed
+2026-06-04 04:13:06,807 - INFO - Data saved to SQLite database
+2026-06-04 04:13:16,046 - INFO - Chart generated successfully
+2026-06-04 05:27:37,271 - INFO - Orders cleaned | duplicates=1 | removed=5
+2026-06-04 05:27:37,277 - INFO - Users cleaned | duplicates=0 | removed=0
+2026-06-04 05:27:37,359 - INFO - Data saved to SQLite
+2026-06-04 05:27:38,067 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 05:27:38,070 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 05:35:48,615 - INFO - CSV files loaded
+2026-06-04 05:35:48,674 - INFO - Data cleaned
+2026-06-04 05:35:48,763 - INFO - Data saved to database
+2026-06-04 05:35:48,906 - INFO - Analysis completed
+2026-06-04 05:35:49,967 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 05:35:49,972 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 05:35:50,439 - INFO - Charts generated
+2026-06-04 06:04:28,009 - INFO - CSV files loaded
+2026-06-04 06:04:28,067 - INFO - Data cleaned
+2026-06-04 06:04:28,172 - INFO - Data saved to database
+2026-06-04 06:04:28,342 - INFO - Analysis completed
+2026-06-04 06:04:29,760 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 06:04:29,767 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 06:04:29,983 - INFO - Charts generated
+2026-06-04 06:23:54,833 - INFO - CSV files loaded
+2026-06-04 06:23:54,943 - INFO - Data cleaned
+2026-06-04 06:23:54,985 - INFO - Cleaned CSV files saved
+2026-06-04 06:23:55,359 - INFO - Data saved to database
+2026-06-04 06:23:55,695 - INFO - Analysis completed
+2026-06-04 06:23:57,494 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 06:23:57,501 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 06:23:59,310 - INFO - Charts generated
+2026-06-04 07:31:07,517 - INFO - CSV files loaded
+2026-06-04 07:31:07,603 - INFO - Data cleaned
+2026-06-04 07:31:07,629 - INFO - Cleaned CSV files saved
+2026-06-04 07:31:07,754 - INFO - Data saved to database
+2026-06-04 07:31:07,911 - INFO - Analysis completed
+2026-06-04 07:31:09,964 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 07:31:09,971 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 07:31:10,461 - INFO - Charts generated
+2026-06-04 21:50:32,844 - INFO - CSV files loaded
+2026-06-04 21:50:32,936 - INFO - Data cleaned
+2026-06-04 21:50:32,968 - INFO - Cleaned CSV files saved
+2026-06-04 21:50:33,081 - INFO - Data saved to database
+2026-06-04 21:50:33,231 - INFO - Analysis completed
+2026-06-04 21:50:37,023 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:50:37,027 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:50:37,620 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:50:37,620 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:50:38,076 - INFO - Charts generated
+2026-06-04 21:51:18,634 - INFO - CSV files loaded
+2026-06-04 21:51:18,708 - INFO - Data cleaned
+2026-06-04 21:51:18,736 - INFO - Cleaned CSV files saved
+2026-06-04 21:51:18,832 - INFO - Data saved to database
+2026-06-04 21:51:19,078 - INFO - Analysis completed
+2026-06-04 21:51:21,695 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:51:21,699 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:51:22,049 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:51:22,055 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-04 21:51:22,416 - INFO - Charts generated
+2026-06-08 17:59:30,408 - INFO - CSV files loaded
+2026-06-08 17:59:30,472 - INFO - Data cleaned
+2026-06-08 17:59:30,496 - INFO - Cleaned CSV files saved
+2026-06-08 17:59:30,591 - INFO - Data saved to database
+2026-06-08 17:59:30,720 - INFO - Analysis completed
+2026-06-08 17:59:33,488 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 17:59:33,494 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 17:59:33,819 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 17:59:33,820 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 17:59:34,228 - INFO - Charts generated
+2026-06-08 20:24:01,420 - INFO - CSV files loaded
+2026-06-08 20:24:01,495 - INFO - Data cleaned
+2026-06-08 20:24:01,521 - INFO - Cleaned CSV files saved
+2026-06-08 20:24:01,620 - INFO - Data saved to database
+2026-06-08 20:24:01,776 - INFO - Analysis completed
+2026-06-08 20:24:04,336 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 20:24:04,345 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 20:24:04,666 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 20:24:04,668 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-06-08 20:24:05,043 - INFO - Charts generated
